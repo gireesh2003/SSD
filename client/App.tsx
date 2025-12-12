@@ -91,20 +91,20 @@ const App = () => (
           {/* Training Programs Routes */}
           <Route path="/backhoe-loader" element={<BackhoeLoader />} />
           <Route
-  path="/excavator-operator"
-  element={
-    <Comingsoon/>
-  }
-/>
-    
+            path="/agriculture"
+            element={<Agriculture />}
+          />
+          <Route
+            path="/excavator-operator"
+            element={<Comingsoon />}
+          />
           <Route
             path="/equipment-mechanic"
-            element={
-              <Route path="/equipment-mechanic"
-              element={<Comingsoon />}/>
-              
-            
-            }
+            element={<Comingsoon />}
+          />
+          <Route
+            path="/coming-soon"
+            element={<Comingsoon />}
           />
 
           {/* Partners Routes */}
