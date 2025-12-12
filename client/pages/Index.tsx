@@ -210,10 +210,10 @@ export default function Index() {
       <section className="py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-fade-in">
               Success Stories That Inspire
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto animate-fade-in-delay">
               Hear from graduates who transformed their lives
             </p>
           </div>
@@ -222,13 +222,15 @@ export default function Index() {
             {[1, 2, 3].map((story) => (
               <div
                 key={story}
-                className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200 hover:shadow-xl transition-all"
+                className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200 hover:shadow-xl transition-all group animate-fade-in-up"
+                style={{ animationDelay: `${(story - 1) * 100}ms` }}
               >
                 <div className="flex items-center gap-3 mb-4">
                   {[...Array(5)].map((_, i) => (
                     <Star
                       key={i}
-                      className="w-5 h-5 fill-amber-400 text-amber-400"
+                      className="w-5 h-5 fill-amber-400 text-amber-400 group-hover:scale-110 transition-transform duration-300"
+                      style={{ transitionDelay: `${i * 50}ms` }}
                     />
                   ))}
                 </div>
@@ -238,7 +240,7 @@ export default function Index() {
                   changed."
                 </p>
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full"></div>
+                  <div className="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full group-hover:scale-110 transition-transform duration-300"></div>
                   <div>
                     <p className="font-bold text-gray-900">
                       [Graduate {story}]
@@ -255,10 +257,10 @@ export default function Index() {
           <div className="text-center mt-12">
             <Link
               to="/testimonials"
-              className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all"
+              className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all transform hover:scale-105 group"
             >
               Read More Stories
-              <ArrowRight className="ml-2 w-5 h-5" />
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </div>
