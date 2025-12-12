@@ -101,96 +101,52 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Featured Programs */}
-      <section className="py-24 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      {/* Featured Programs - SEEP Card */}
+      <section className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-green-50 via-white to-blue-50 opacity-50"></div>
+        <div className="absolute top-10 right-0 w-80 h-80 bg-green-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-pulse"></div>
+        <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-pulse"></div>
+
+        <div className="max-w-4xl mx-auto relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-              Our Core Programs
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-fade-in">
+              Our Comprehensive Program
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Industry-recognized training designed to create real career
-              opportunities and sustainable community development
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto animate-fade-in-delay">
+              The SEEP (Skills for Employment and Empowerment Program) unites all our core training initiatives under one transformative umbrella
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                icon: "🏗️",
-                title: "Heavy Equipment Training",
-                desc: "Backhoe loader operator training with hands-on experience and job placement",
-                link: "/backhoe-loader",
-                gradient: "from-blue-500 to-blue-700",
-                stats: "200+ Trained",
-              },
-              {
-                icon: "💼",
-                title: "Skills for Industry",
-                desc: "Industry-aligned skills development with employer partnerships and certifications",
-                link: "/skills-for-industry",
-                gradient: "from-indigo-500 to-blue-600",
-                stats: "85% Placement",
-              },
-              {
-                icon: "🌱",
-                title: "Community Development",
-                desc: "SEEP program for sustainable community and economic growth initiatives",
-                link: "/seep",
-                gradient: "from-green-500 to-blue-600",
-                stats: "50+ Communities",
-              },
-              {
-                icon: "🚜",
-                title: "Agricultural Training",
-                desc: "Modern farming techniques, crop management, and sustainable agricultural practices",
-                link: "/agriculture",
-                gradient: "from-amber-500 to-orange-600",
-                stats: "Coming Soon",
-              },
-              {
-                icon: "🎓",
-                title: "Scholarship Program",
-                desc: "Full to partial tuition support, training materials, and job placement assistance",
-                link: "/scholarship",
-                gradient: "from-amber-600 to-orange-700",
-                stats: "100% Coverage",
-              },
-              {
-                icon: "🔧",
-                title: "Advanced Technical Training",
-                desc: "Excavator operation and heavy equipment mechanics for specialized roles",
-                link: "/coming-soon",
-                gradient: "from-slate-600 to-gray-700",
-                stats: "Coming Soon",
-              },
-            ].map((program, index) => (
-              <Link
-                key={index}
-                to={program.link}
-                className="group relative overflow-hidden rounded-2xl"
-              >
-                <div
-                  className={`absolute inset-0 bg-gradient-to-br ${program.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
-                ></div>
-                <div className="relative bg-white border-2 border-gray-200 group-hover:border-transparent rounded-2xl p-8 h-full flex flex-col transition-all">
-                  <div className="text-6xl mb-4">{program.icon}</div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-white transition-colors">
-                    {program.title}
-                  </h3>
-                  <p className="text-gray-600 mb-6 flex-grow group-hover:text-white/90 transition-colors">
-                    {program.desc}
-                  </p>
-                  <div className="flex items-center justify-between">
-                    <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 text-xs font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
-                      {program.stats}
-                    </span>
-                    <ArrowRight className="w-5 h-5 text-blue-600 group-hover:text-white transition-colors transform group-hover:translate-x-2" />
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
+          <Link
+            to="/seep"
+            className="group relative overflow-hidden rounded-3xl block h-full transform transition-all duration-500 hover:scale-105"
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-green-500 via-blue-600 to-blue-800 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative bg-white border-3 border-green-200 group-hover:border-transparent rounded-3xl p-12 sm:p-16 flex flex-col items-center text-center shadow-xl group-hover:shadow-2xl transition-all duration-500">
+              <div className="text-8xl mb-8 animate-bounce-slow">🌍</div>
+              <h3 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 group-hover:text-white transition-colors duration-300">
+                SEEP Program
+              </h3>
+              <p className="text-xl text-gray-700 group-hover:text-white/90 transition-colors duration-300 mb-8 leading-relaxed max-w-2xl">
+                Skills for Employment and Empowerment Program - A comprehensive initiative encompassing Heavy Equipment Training, Agricultural Development, Advanced Technical Training, and Community Empowerment
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 items-center justify-center w-full mb-8">
+                <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
+                  🎯 4 Training Modules
+                </span>
+                <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
+                  🚀 Career Focused
+                </span>
+                <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
+                  ✨ Verified Outcomes
+                </span>
+              </div>
+              <div className="flex items-center justify-center gap-2 text-green-600 group-hover:text-white transition-colors duration-300">
+                <span className="font-bold text-lg">Explore All Programs</span>
+                <ArrowRight className="w-6 h-6 transform group-hover:translate-x-2 transition-transform duration-300" />
+              </div>
+            </div>
+          </Link>
         </div>
       </section>
 
