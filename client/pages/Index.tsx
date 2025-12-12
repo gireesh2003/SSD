@@ -194,64 +194,6 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Scholarship Spotlight */}
-      <section className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
-
-        <div className="max-w-7xl mx-auto relative z-10">
-          <div className="bg-gradient-to-r from-amber-50 via-blue-50 to-blue-100 rounded-3xl border-3 border-amber-200 overflow-hidden">
-            <div className="grid md:grid-cols-2 gap-12 items-center p-12 sm:p-16">
-              {/* Left Content */}
-              <div>
-                <span className="inline-block px-4 py-2 bg-amber-200 text-amber-800 text-sm font-bold rounded-full mb-6">
-                  🎓 MAKE TRAINING ACCESSIBLE
-                </span>
-                <h2 className="text-4xl font-bold text-gray-900 mb-6">
-                  Scholarship Program
-                </h2>
-                <p className="text-lg text-gray-700 mb-6">
-                  Financial circumstances shouldn't limit your potential. Our
-                  scholarship program provides full to partial tuition coverage,
-                  training materials, and job placement support.
-                </p>
-                <ul className="space-y-3 mb-8">
-                  {[
-                    "Up to 100% tuition coverage",
-                    "Training materials included",
-                    "Meals during training",
-                    "Job placement assistance",
-                  ].map((item, idx) => (
-                    <li key={idx} className="flex items-center gap-3">
-                      <span className="w-2 h-2 bg-amber-600 rounded-full"></span>
-                      <span className="text-gray-700 font-semibold">
-                        {item}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  to="/scholarship"
-                  className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-amber-600 to-orange-600 text-white font-bold rounded-xl hover:shadow-xl transition-all transform hover:scale-105"
-                >
-                  Explore Scholarships
-                  <ArrowRight className="ml-2 w-5 h-5" />
-                </Link>
-              </div>
-
-              {/* Right Image */}
-              <div className="bg-gradient-to-br from-amber-300 to-orange-300 rounded-2xl border-4 border-dashed border-amber-400 h-96 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-7xl mb-4">🎓</div>
-                  <p className="text-amber-900 font-bold text-lg">
-                    Scholarship Image
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Why Choose Us */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-blue-50">
