@@ -110,7 +110,7 @@ export default function Index() {
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Industry-recognized training designed to create real career
-              opportunities
+              opportunities and sustainable community development
             </p>
           </div>
 
@@ -119,7 +119,7 @@ export default function Index() {
               {
                 icon: "🏗️",
                 title: "Heavy Equipment Training",
-                desc: "Operate and maintain backhoe loaders, excavators, and heavy machinery",
+                desc: "Backhoe loader operator training with hands-on experience and job placement",
                 link: "/backhoe-loader",
                 gradient: "from-blue-500 to-blue-700",
                 stats: "200+ Trained",
@@ -127,7 +127,7 @@ export default function Index() {
               {
                 icon: "💼",
                 title: "Skills for Industry",
-                desc: "Industry-aligned skills development with employer partnerships",
+                desc: "Industry-aligned skills development with employer partnerships and certifications",
                 link: "/skills-for-industry",
                 gradient: "from-indigo-500 to-blue-600",
                 stats: "85% Placement",
@@ -135,10 +135,34 @@ export default function Index() {
               {
                 icon: "🌱",
                 title: "Community Development",
-                desc: "SEEP program for sustainable community and economic growth",
+                desc: "SEEP program for sustainable community and economic growth initiatives",
                 link: "/seep",
                 gradient: "from-green-500 to-blue-600",
                 stats: "50+ Communities",
+              },
+              {
+                icon: "🚜",
+                title: "Agricultural Training",
+                desc: "Modern farming techniques, crop management, and sustainable agricultural practices",
+                link: "/agriculture",
+                gradient: "from-amber-500 to-orange-600",
+                stats: "Coming Soon",
+              },
+              {
+                icon: "🎓",
+                title: "Scholarship Program",
+                desc: "Full to partial tuition support, training materials, and job placement assistance",
+                link: "/scholarship",
+                gradient: "from-amber-600 to-orange-700",
+                stats: "100% Coverage",
+              },
+              {
+                icon: "🔧",
+                title: "Advanced Technical Training",
+                desc: "Excavator operation and heavy equipment mechanics for specialized roles",
+                link: "/coming-soon",
+                gradient: "from-slate-600 to-gray-700",
+                stats: "Coming Soon",
               },
             ].map((program, index) => (
               <Link
