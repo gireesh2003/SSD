@@ -6,6 +6,7 @@ interface CarouselImage {
   icon: string;
   title: string;
   description: string;
+  backgroundImage?: string;
 }
 
 interface ImageCarouselProps {
@@ -22,30 +23,35 @@ const defaultImages: CarouselImage[] = [
     icon: "🎓",
     title: "Quality Training Programs",
     description: "Industry-certified courses for skill development",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 2,
     icon: "🤝",
     title: "Community Partnership",
     description: "Working together to build sustainable communities",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 3,
     icon: "💼",
     title: "Employment Generation",
     description: "Creating opportunities for career advancement",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 4,
     icon: "🌱",
     title: "Sustainable Development",
     description: "Building a better future for all",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 5,
     icon: "🏆",
     title: "Excellence in Training",
     description: "Recognized and awarded programs",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
 ];
 
