@@ -16,18 +16,18 @@ export default function Index() {
   return (
     <div className="min-h-screen bg-white">
       {/* Trusted Banner */}
-      <section className="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 px-4 sm:px-6 lg:px-8">
+      <section className="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="max-w-7xl mx-auto flex items-center justify-center gap-8 flex-wrap text-sm font-semibold">
-          <div className="flex items-center gap-2">
-            <Star className="w-4 h-4 text-amber-300" />
+          <div className="flex items-center gap-2 animate-slide-in-left" style={{ animationDelay: "0s" }}>
+            <Star className="w-4 h-4 text-amber-300 animate-pulse" />
             Trusted by 50,000+ Students
           </div>
-          <div className="flex items-center gap-2">
-            <Star className="w-4 h-4 text-amber-300" />
+          <div className="flex items-center gap-2 animate-slide-in-left" style={{ animationDelay: "0.1s" }}>
+            <Star className="w-4 h-4 text-amber-300 animate-pulse" style={{ animationDelay: "0.5s" }} />
             25+ Years Experience
           </div>
-          <div className="flex items-center gap-2">
-            <Star className="w-4 h-4 text-amber-300" />
+          <div className="flex items-center gap-2 animate-slide-in-left" style={{ animationDelay: "0.2s" }}>
+            <Star className="w-4 h-4 text-amber-300 animate-pulse" style={{ animationDelay: "1s" }} />
             100% Job Placement Support
           </div>
         </div>
