@@ -34,8 +34,8 @@ export default function Index() {
       </section>
 
       {/* Hero with Carousel */}
-      <section className="relative px-4 sm:px-6 lg:px-8 py-12">
-        <div className="max-w-7xl mx-auto">
+      <section className="relative px-4 sm:px-6 lg:px-8 py-12 overflow-hidden">
+        <div className="max-w-7xl mx-auto animate-fade-in">
           <ImageCarousel
             autoPlay={true}
             autoPlayInterval={6000}
@@ -48,24 +48,24 @@ export default function Index() {
       {/* Main Value Prop */}
       <section className="relative -mt-20 px-4 sm:px-6 lg:px-8 pb-20 z-10">
         <div className="max-w-5xl mx-auto">
-          <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14">
-            <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 leading-tight text-center">
+          <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14 animate-fade-in-up group hover:shadow-3xl transition-all duration-500">
+            <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 leading-tight text-center group-hover:text-blue-700 transition-colors duration-300">
               Empowering Communities, Building Sustainable Futures
             </h1>
-            <p className="text-lg text-gray-700 text-center mb-10 max-w-3xl mx-auto">
+            <p className="text-lg text-gray-700 text-center mb-10 max-w-3xl mx-auto group-hover:text-gray-900 transition-colors duration-300">
               At Swaraj Society for Development, we believe every individual deserves the opportunity to thrive. Through skills training, agricultural development, community partnerships, and sustainable initiatives, we transform lives and create lasting positive change.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:from-blue-700 hover:to-blue-800 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:from-blue-700 hover:to-blue-800 transition-all shadow-lg hover:shadow-xl transform hover:scale-105 group/btn"
               >
                 Start Your Journey
-                <ArrowRight className="ml-2 w-5 h-5" />
+                <ArrowRight className="ml-2 w-5 h-5 group-hover/btn:translate-x-1 transition-transform" />
               </Link>
               <Link
                 to="/about"
-                className="inline-flex items-center justify-center px-10 py-4 bg-white text-blue-600 font-bold rounded-xl border-2 border-blue-600 hover:bg-blue-50 transition-all"
+                className="inline-flex items-center justify-center px-10 py-4 bg-white text-blue-600 font-bold rounded-xl border-2 border-blue-600 hover:bg-blue-50 transition-all transform hover:scale-105 group/btn"
               >
                 Learn About Us
               </Link>
