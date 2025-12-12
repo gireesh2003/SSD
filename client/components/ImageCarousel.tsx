@@ -107,9 +107,20 @@ export default function ImageCarousel({
             }`}
           >
             {/* Slide Background */}
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-600 to-blue-800">
-              <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
-              <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
+            <div className="absolute inset-0">
+              {/* Background Image */}
+              {image.backgroundImage && (
+                <img
+                  src={image.backgroundImage}
+                  alt={image.title}
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+              )}
+              {/* Blue Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-r from-blue-600/70 to-blue-800/70">
+                <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
+                <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
+              </div>
             </div>
 
             {/* Slide Content */}
