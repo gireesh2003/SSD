@@ -270,10 +270,10 @@ export default function Index() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50 to-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-fade-in">
               Our Work in Action
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto animate-fade-in-delay">
               See the training programs and community initiatives we're leading
             </p>
           </div>
@@ -282,10 +282,11 @@ export default function Index() {
             {[1, 2, 3, 4].map((item) => (
               <div
                 key={item}
-                className="bg-gradient-to-br from-blue-200 to-blue-100 rounded-xl border-2 border-dashed border-blue-300 h-48 flex items-center justify-center hover:shadow-lg transition-all"
+                className="bg-gradient-to-br from-blue-200 to-blue-100 rounded-xl border-2 border-dashed border-blue-300 h-48 flex items-center justify-center hover:shadow-lg transition-all group animate-fade-in-up"
+                style={{ animationDelay: `${(item - 1) * 100}ms` }}
               >
-                <div className="text-center">
-                  <div className="text-4xl mb-2">📸</div>
+                <div className="text-center group-hover:scale-110 transition-transform duration-300">
+                  <div className="text-4xl mb-2 group-hover:animate-bounce">📸</div>
                   <p className="text-blue-700 font-semibold text-sm">
                     Gallery {item}
                   </p>
@@ -297,10 +298,10 @@ export default function Index() {
           <div className="text-center">
             <Link
               to="/gallery"
-              className="inline-flex items-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:shadow-xl transition-all transform hover:scale-105"
+              className="inline-flex items-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:shadow-xl transition-all transform hover:scale-105 group"
             >
               Explore Full Gallery
-              <ArrowRight className="ml-2 w-5 h-5" />
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </div>
