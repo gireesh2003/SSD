@@ -20,6 +20,7 @@ import SEEP from "./pages/SEEP";
 import SkillsForIndustry from "./pages/SkillsForIndustry";
 import BackhoeLoader from "./pages/BackhoeLoader";
 import Scholarship from "./pages/Scholarship";
+import Agriculture from "./pages/Agriculture";
 import GenericPage from "./pages/GenericPage";
 import Comingsoon from "./pages/comingsoon";
 
