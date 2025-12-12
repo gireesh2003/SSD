@@ -50,12 +50,10 @@ export default function Index() {
         <div className="max-w-5xl mx-auto">
           <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14">
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 leading-tight text-center">
-              Transform Your Future With Professional Skills Training
+              Empowering Communities, Building Sustainable Futures
             </h1>
             <p className="text-lg text-gray-700 text-center mb-10 max-w-3xl mx-auto">
-              Swaraj Society for Development provides world-class training, job
-              placement, and scholarship support to build thriving careers and
-              communities.
+              At Swaraj Society for Development, we believe every individual deserves the opportunity to thrive. Through skills training, agricultural development, community partnerships, and sustainable initiatives, we transform lives and create lasting positive change.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
