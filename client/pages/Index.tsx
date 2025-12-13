@@ -253,7 +253,7 @@ export default function Index() {
           <div className="text-center mt-12">
             <Link
               to="/testimonials"
-              className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all transform hover:scale-105 group"
+              className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all group"
             >
               Read More Stories
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
