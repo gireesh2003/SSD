@@ -282,11 +282,13 @@ export default function Index() {
             {[1, 2, 3, 4].map((item) => (
               <div
                 key={item}
-                className="bg-gradient-to-br from-blue-200 to-blue-100 rounded-xl border-2 border-dashed border-blue-300 h-48 flex items-center justify-center hover:shadow-lg transition-all group animate-fade-in-up"
+                className="bg-gradient-to-br from-blue-200 to-blue-100 rounded-xl border-2 border-dashed border-blue-300 h-48 flex items-center justify-center hover:shadow-lg transition-all group animate-fade-in-up overflow-hidden hover-glow"
                 style={{ animationDelay: `${(item - 1) * 100}ms` }}
               >
-                <div className="text-center group-hover:scale-110 transition-transform duration-300">
-                  <div className="text-4xl mb-2 group-hover:animate-bounce">📸</div>
+                {/* Image will be placed here */}
+                <div className="absolute inset-0 bg-cover bg-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="text-center group-hover:scale-110 transition-transform duration-300 relative z-10">
+                  <div className="text-4xl mb-2 animate-subtle-bounce">📸</div>
                   <p className="text-blue-700 font-semibold text-sm">
                     Gallery {item}
                   </p>
