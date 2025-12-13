@@ -104,26 +104,26 @@ export default function Index() {
       {/* Featured Programs - SEEP Card */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-green-50 via-white to-blue-50 opacity-50"></div>
-        <div className="absolute top-10 right-0 w-80 h-80 bg-green-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-pulse"></div>
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-pulse"></div>
+        <div className="absolute top-10 right-0 w-80 h-80 bg-green-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15"></div>
+        <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15"></div>
 
         <div className="max-w-4xl mx-auto relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-fade-in">
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
               Our Comprehensive Program
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto animate-fade-in-delay">
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               The SEEP (Skills for Employment and Empowerment Program) unites all our core training initiatives under one transformative umbrella
             </p>
           </div>
 
           <Link
             to="/seep"
-            className="group relative overflow-hidden rounded-3xl block h-full transform transition-all duration-500 hover:scale-105 hover-lift"
+            className="group relative overflow-hidden rounded-3xl block h-full transform transition-all duration-500 hover:scale-105"
           >
             <div className="absolute inset-0 bg-gradient-to-br from-green-500 via-blue-600 to-blue-800 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-            <div className="relative bg-white border-3 border-green-200 group-hover:border-transparent rounded-3xl p-12 sm:p-16 flex flex-col items-center text-center shadow-xl group-hover:shadow-2xl transition-all duration-500 group-hover:glow-pulse">
-              <div className="text-8xl mb-8 animate-subtle-bounce hover-glow">🌍</div>
+            <div className="relative bg-white border-3 border-green-200 group-hover:border-transparent rounded-3xl p-12 sm:p-16 flex flex-col items-center text-center shadow-xl group-hover:shadow-2xl transition-all duration-500">
+              <div className="text-8xl mb-8">🌍</div>
               <h3 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 group-hover:text-white transition-colors duration-300">
                 SEEP Program
               </h3>
