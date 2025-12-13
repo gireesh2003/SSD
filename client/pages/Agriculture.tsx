@@ -152,9 +152,10 @@ export default function Agriculture() {
               return (
                 <div
                   key={index}
-                  className="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl border-2 border-green-200 hover:shadow-lg transition-all text-center"
+                  className="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl border-2 border-green-200 hover:shadow-lg transition-all text-center group animate-fade-in-up hover-glow"
+                  style={{ animationDelay: `${index * 100}ms` }}
                 >
-                  <Icon className="w-12 h-12 text-green-600 mx-auto mb-4" />
+                  <Icon className="w-12 h-12 text-green-600 mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 animate-subtle-bounce" style={{ animationDelay: `${index * 0.3}s` }} />
                   <h3 className="text-lg font-bold text-gray-900 mb-2">
                     {benefit.title}
                   </h3>
