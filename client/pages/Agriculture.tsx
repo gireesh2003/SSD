@@ -83,12 +83,12 @@ export default function Agriculture() {
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-            <div className="bg-gradient-to-br from-green-200 to-green-100 rounded-2xl border-4 border-dashed border-green-300 h-96 flex items-center justify-center overflow-hidden group hover-glow">
+            <div className="bg-gradient-to-br from-green-200 to-green-100 rounded-2xl border-4 border-dashed border-green-300 h-96 flex items-center justify-center overflow-hidden group">
               {/* Image will be placed here */}
               <div className="absolute inset-0 bg-cover bg-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="text-center relative z-10">
-                <div className="text-6xl mb-4 animate-scale-in">🚜</div>
-                <p className="text-green-700 font-bold animate-fade-in" style={{ animationDelay: "0.2s" }}>Agricultural Training</p>
+                <div className="text-6xl mb-4">🚜</div>
+                <p className="text-green-700 font-bold">Agricultural Training</p>
               </div>
             </div>
             <div>
