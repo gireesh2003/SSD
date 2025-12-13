@@ -231,7 +231,7 @@ export default function SEEP() {
       {/* Key Outcomes */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center animate-fade-in">
+          <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">
             Program Benefits & Outcomes
           </h2>
           <div className="grid md:grid-cols-4 gap-8">
@@ -259,10 +259,9 @@ export default function SEEP() {
             ].map((benefit, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-2xl border-2 border-green-200 hover:border-green-400 hover:shadow-xl transition-all text-center group animate-fade-in-up hover-glow"
-                style={{ animationDelay: `${index * 100}ms` }}
+                className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-2xl border-2 border-green-200 hover:border-green-400 hover:shadow-xl transition-all text-center group"
               >
-                <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300 animate-subtle-bounce" style={{ animationDelay: `${index * 0.3}s` }}>
+                <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300">
                   {benefit.icon}
                 </div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">
