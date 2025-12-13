@@ -16,7 +16,7 @@ export default function Index() {
   return (
     <div className="min-h-screen bg-white">
       {/* Trusted Banner */}
-      <section className="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 px-4 sm:px-6 lg:px-8">
+      <section className="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="max-w-7xl mx-auto flex items-center justify-center gap-8 flex-wrap text-sm font-semibold">
           <div className="flex items-center gap-2">
             <Star className="w-4 h-4 text-amber-300" />
@@ -34,7 +34,7 @@ export default function Index() {
       </section>
 
       {/* Hero with Carousel */}
-      <section className="relative px-4 sm:px-6 lg:px-8 py-12">
+      <section className="relative px-4 sm:px-6 lg:px-8 py-12 overflow-hidden">
         <div className="max-w-7xl mx-auto">
           <ImageCarousel
             autoPlay={true}
@@ -48,26 +48,28 @@ export default function Index() {
       {/* Main Value Prop */}
       <section className="relative -mt-20 px-4 sm:px-6 lg:px-8 pb-20 z-10">
         <div className="max-w-5xl mx-auto">
-          <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14">
-            <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 leading-tight text-center">
-              Transform Your Future With Professional Skills Training
+          <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14 group hover:shadow-3xl transition-all duration-500">
+            <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 leading-tight text-center group-hover:text-blue-700 transition-colors duration-300">
+              Empowering Communities, Building Sustainable Futures
             </h1>
-            <p className="text-lg text-gray-700 text-center mb-10 max-w-3xl mx-auto">
-              Swaraj Society for Development provides world-class training, job
-              placement, and scholarship support to build thriving careers and
-              communities.
+            <p className="text-lg text-gray-700 text-center mb-10 max-w-3xl mx-auto group-hover:text-gray-900 transition-colors duration-300">
+              At Swaraj Society for Development, we believe every individual
+              deserves the opportunity to thrive. Through skills training,
+              agricultural development, community partnerships, and sustainable
+              initiatives, we transform lives and create lasting positive
+              change.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:from-blue-700 hover:to-blue-800 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:from-blue-700 hover:to-blue-800 transition-all shadow-lg hover:shadow-xl group/btn"
               >
                 Start Your Journey
-                <ArrowRight className="ml-2 w-5 h-5" />
+                <ArrowRight className="ml-2 w-5 h-5 group-hover/btn:translate-x-1 transition-transform" />
               </Link>
               <Link
                 to="/about"
-                className="inline-flex items-center justify-center px-10 py-4 bg-white text-blue-600 font-bold rounded-xl border-2 border-blue-600 hover:bg-blue-50 transition-all"
+                className="inline-flex items-center justify-center px-10 py-4 bg-white text-blue-600 font-bold rounded-xl border-2 border-blue-600 hover:bg-blue-50 transition-all group/btn"
               >
                 Learn About Us
               </Link>
@@ -103,131 +105,57 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Featured Programs */}
-      <section className="py-24 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      {/* Featured Programs - SEEP Card */}
+      <section className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-green-50 via-white to-blue-50 opacity-50"></div>
+        <div className="absolute top-10 right-0 w-80 h-80 bg-green-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15"></div>
+        <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-15"></div>
+
+        <div className="max-w-4xl mx-auto relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-              Our Core Programs
+              Our Comprehensive Program
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Industry-recognized training designed to create real career
-              opportunities
+              The SEEP (Skills for Employment and Empowerment Program) unites
+              all our core training initiatives under one transformative
+              umbrella
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                icon: "🏗️",
-                title: "Heavy Equipment Training",
-                desc: "Operate and maintain backhoe loaders, excavators, and heavy machinery",
-                link: "/backhoe-loader",
-                gradient: "from-blue-500 to-blue-700",
-                stats: "200+ Trained",
-              },
-              {
-                icon: "💼",
-                title: "Skills for Industry",
-                desc: "Industry-aligned skills development with employer partnerships",
-                link: "/skills-for-industry",
-                gradient: "from-indigo-500 to-blue-600",
-                stats: "85% Placement",
-              },
-              {
-                icon: "🌱",
-                title: "Community Development",
-                desc: "SEEP program for sustainable community and economic growth",
-                link: "/seep",
-                gradient: "from-green-500 to-blue-600",
-                stats: "50+ Communities",
-              },
-            ].map((program, index) => (
-              <Link
-                key={index}
-                to={program.link}
-                className="group relative overflow-hidden rounded-2xl"
-              >
-                <div
-                  className={`absolute inset-0 bg-gradient-to-br ${program.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
-                ></div>
-                <div className="relative bg-white border-2 border-gray-200 group-hover:border-transparent rounded-2xl p-8 h-full flex flex-col transition-all">
-                  <div className="text-6xl mb-4">{program.icon}</div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-white transition-colors">
-                    {program.title}
-                  </h3>
-                  <p className="text-gray-600 mb-6 flex-grow group-hover:text-white/90 transition-colors">
-                    {program.desc}
-                  </p>
-                  <div className="flex items-center justify-between">
-                    <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 text-xs font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
-                      {program.stats}
-                    </span>
-                    <ArrowRight className="w-5 h-5 text-blue-600 group-hover:text-white transition-colors transform group-hover:translate-x-2" />
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Scholarship Spotlight */}
-      <section className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
-
-        <div className="max-w-7xl mx-auto relative z-10">
-          <div className="bg-gradient-to-r from-amber-50 via-blue-50 to-blue-100 rounded-3xl border-3 border-amber-200 overflow-hidden">
-            <div className="grid md:grid-cols-2 gap-12 items-center p-12 sm:p-16">
-              {/* Left Content */}
-              <div>
-                <span className="inline-block px-4 py-2 bg-amber-200 text-amber-800 text-sm font-bold rounded-full mb-6">
-                  🎓 MAKE TRAINING ACCESSIBLE
+          <Link
+            to="/seep"
+            className="group relative overflow-hidden rounded-3xl block h-full transform transition-all duration-500 hover:scale-105"
+          >
+            <div className="absolute inset-0 bg-gradient-to-br from-green-500 via-blue-600 to-blue-800 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <div className="relative bg-white border-3 border-green-200 group-hover:border-transparent rounded-3xl p-12 sm:p-16 flex flex-col items-center text-center shadow-xl group-hover:shadow-2xl transition-all duration-500">
+              <div className="text-8xl mb-8">🌍</div>
+              <h3 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 group-hover:text-white transition-colors duration-300">
+                SEEP Program
+              </h3>
+              <p className="text-xl text-gray-700 group-hover:text-white/90 transition-colors duration-300 mb-8 leading-relaxed max-w-2xl">
+                Skills for Employment and Empowerment Program - A comprehensive
+                initiative encompassing Heavy Equipment Training, Agricultural
+                Development, Advanced Technical Training, and Community
+                Empowerment
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 items-center justify-center w-full mb-8">
+                <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
+                  🎯 4 Training Modules
                 </span>
-                <h2 className="text-4xl font-bold text-gray-900 mb-6">
-                  Scholarship Program
-                </h2>
-                <p className="text-lg text-gray-700 mb-6">
-                  Financial circumstances shouldn't limit your potential. Our
-                  scholarship program provides full to partial tuition coverage,
-                  training materials, and job placement support.
-                </p>
-                <ul className="space-y-3 mb-8">
-                  {[
-                    "Up to 100% tuition coverage",
-                    "Training materials included",
-                    "Meals during training",
-                    "Job placement assistance",
-                  ].map((item, idx) => (
-                    <li key={idx} className="flex items-center gap-3">
-                      <span className="w-2 h-2 bg-amber-600 rounded-full"></span>
-                      <span className="text-gray-700 font-semibold">
-                        {item}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  to="/scholarship"
-                  className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-amber-600 to-orange-600 text-white font-bold rounded-xl hover:shadow-xl transition-all transform hover:scale-105"
-                >
-                  Explore Scholarships
-                  <ArrowRight className="ml-2 w-5 h-5" />
-                </Link>
+                <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
+                  🚀 Career Focused
+                </span>
+                <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
+                  ✨ Verified Outcomes
+                </span>
               </div>
-
-              {/* Right Image */}
-              <div className="bg-gradient-to-br from-amber-300 to-orange-300 rounded-2xl border-4 border-dashed border-amber-400 h-96 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-7xl mb-4">🎓</div>
-                  <p className="text-amber-900 font-bold text-lg">
-                    Scholarship Image
-                  </p>
-                </div>
+              <div className="flex items-center justify-center gap-2 text-green-600 group-hover:text-white transition-colors duration-300">
+                <span className="font-bold text-lg">Explore All Programs</span>
+                <ArrowRight className="w-6 h-6 transform group-hover:translate-x-2 transition-transform duration-300" />
               </div>
             </div>
-          </div>
+          </Link>
         </div>
       </section>
 
@@ -270,9 +198,9 @@ export default function Index() {
               return (
                 <div
                   key={index}
-                  className="bg-white p-8 rounded-2xl border-2 border-gray-100 hover:border-blue-400 hover:shadow-xl transition-all text-center"
+                  className="bg-white p-8 rounded-2xl border-2 border-gray-100 hover:border-blue-400 hover:shadow-xl transition-all text-center group"
                 >
-                  <Icon className="w-12 h-12 text-blue-600 mx-auto mb-4" />
+                  <Icon className="w-12 h-12 text-blue-600 mx-auto mb-4 group-hover:scale-125 transition-transform duration-300" />
                   <h3 className="text-lg font-bold text-gray-900 mb-2">
                     {feature.title}
                   </h3>
@@ -300,13 +228,13 @@ export default function Index() {
             {[1, 2, 3].map((story) => (
               <div
                 key={story}
-                className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200 hover:shadow-xl transition-all"
+                className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200 hover:shadow-xl transition-all group"
               >
                 <div className="flex items-center gap-3 mb-4">
                   {[...Array(5)].map((_, i) => (
                     <Star
                       key={i}
-                      className="w-5 h-5 fill-amber-400 text-amber-400"
+                      className="w-5 h-5 fill-amber-400 text-amber-400 group-hover:scale-110 transition-transform duration-300"
                     />
                   ))}
                 </div>
@@ -316,7 +244,7 @@ export default function Index() {
                   changed."
                 </p>
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full"></div>
+                  <div className="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full group-hover:scale-110 transition-transform duration-300"></div>
                   <div>
                     <p className="font-bold text-gray-900">
                       [Graduate {story}]
@@ -333,10 +261,10 @@ export default function Index() {
           <div className="text-center mt-12">
             <Link
               to="/testimonials"
-              className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all"
+              className="inline-flex items-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-all group"
             >
               Read More Stories
-              <ArrowRight className="ml-2 w-5 h-5" />
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </div>
@@ -358,9 +286,11 @@ export default function Index() {
             {[1, 2, 3, 4].map((item) => (
               <div
                 key={item}
-                className="bg-gradient-to-br from-blue-200 to-blue-100 rounded-xl border-2 border-dashed border-blue-300 h-48 flex items-center justify-center hover:shadow-lg transition-all"
+                className="bg-gradient-to-br from-blue-200 to-blue-100 rounded-xl border-2 border-dashed border-blue-300 h-48 flex items-center justify-center hover:shadow-lg transition-all group overflow-hidden"
               >
-                <div className="text-center">
+                {/* Image will be placed here */}
+                <div className="absolute inset-0 bg-cover bg-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="text-center group-hover:scale-110 transition-transform duration-300 relative z-10">
                   <div className="text-4xl mb-2">📸</div>
                   <p className="text-blue-700 font-semibold text-sm">
                     Gallery {item}
@@ -373,10 +303,10 @@ export default function Index() {
           <div className="text-center">
             <Link
               to="/gallery"
-              className="inline-flex items-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:shadow-xl transition-all transform hover:scale-105"
+              className="inline-flex items-center px-10 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold rounded-xl hover:shadow-xl transition-all group"
             >
               Explore Full Gallery
-              <ArrowRight className="ml-2 w-5 h-5" />
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </div>
@@ -399,15 +329,21 @@ export default function Index() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/contact"
-              className="px-10 py-4 bg-white text-blue-600 font-bold rounded-xl hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+              className="px-10 py-4 bg-white text-blue-600 font-bold rounded-xl hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl group"
             >
-              Get Started Today
+              <span className="flex items-center justify-center gap-2">
+                Get Started Today
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </Link>
             <Link
-              to="/scholarship"
-              className="px-10 py-4 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+              to="/seep"
+              className="px-10 py-4 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition-all shadow-lg hover:shadow-xl group"
             >
-              Check Scholarships
+              <span className="flex items-center justify-center gap-2">
+                Explore SEEP
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </span>
             </Link>
           </div>
         </div>

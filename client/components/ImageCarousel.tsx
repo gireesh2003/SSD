@@ -6,6 +6,7 @@ interface CarouselImage {
   icon: string;
   title: string;
   description: string;
+  backgroundImage?: string;
 }
 
 interface ImageCarouselProps {
@@ -22,30 +23,35 @@ const defaultImages: CarouselImage[] = [
     icon: "🎓",
     title: "Quality Training Programs",
     description: "Industry-certified courses for skill development",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 2,
     icon: "🤝",
     title: "Community Partnership",
     description: "Working together to build sustainable communities",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 3,
     icon: "💼",
     title: "Employment Generation",
     description: "Creating opportunities for career advancement",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 4,
     icon: "🌱",
     title: "Sustainable Development",
     description: "Building a better future for all",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
   {
     id: 5,
     icon: "🏆",
     title: "Excellence in Training",
     description: "Recognized and awarded programs",
+    backgroundImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop",
   },
 ];
 
@@ -101,9 +107,20 @@ export default function ImageCarousel({
             }`}
           >
             {/* Slide Background */}
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-600 to-blue-800">
-              <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
-              <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
+            <div className="absolute inset-0">
+              {/* Background Image */}
+              {image.backgroundImage && (
+                <img
+                  src={image.backgroundImage}
+                  alt={image.title}
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+              )}
+              {/* Blue Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-r from-blue-600/70 to-blue-800/70">
+                <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
+                <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
+              </div>
             </div>
 
             {/* Slide Content */}

@@ -118,3 +118,7 @@
     white-space: pre;
   }
 }
+
+@layer utilities {
+  /* Animations removed */
+}
