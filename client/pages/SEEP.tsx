@@ -177,7 +177,7 @@ export default function SEEP() {
               <Link
                 key={program.id}
                 to={program.link}
-                className="group relative overflow-hidden rounded-3xl transform transition-all duration-500 hover:scale-105 animate-fade-in-up"
+                className="group relative overflow-hidden rounded-3xl transform transition-all duration-500 hover:scale-105 hover-lift animate-fade-in-up"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 <div
