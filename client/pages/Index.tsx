@@ -35,7 +35,7 @@ export default function Index() {
 
       {/* Hero with Carousel */}
       <section className="relative px-4 sm:px-6 lg:px-8 py-12 overflow-hidden">
-        <div className="max-w-7xl mx-auto animate-fade-in">
+        <div className="max-w-7xl mx-auto">
           <ImageCarousel
             autoPlay={true}
             autoPlayInterval={6000}
