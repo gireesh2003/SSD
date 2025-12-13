@@ -281,7 +281,7 @@ export default function SEEP() {
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
 
         <div className="max-w-7xl mx-auto relative z-10">
-          <h2 className="text-4xl font-bold text-white mb-12 text-center animate-fade-in">
+          <h2 className="text-4xl font-bold text-white mb-12 text-center">
             Our Impact by Numbers
           </h2>
           <div className="grid md:grid-cols-4 gap-8">
@@ -293,8 +293,7 @@ export default function SEEP() {
             ].map((stat, index) => (
               <div
                 key={index}
-                className="text-center text-white group animate-fade-in-up"
-                style={{ animationDelay: `${index * 100}ms` }}
+                className="text-center text-white group"
               >
                 <div className="text-6xl mb-3 group-hover:scale-125 transition-transform duration-300">
                   {stat.icon}
