@@ -310,8 +310,8 @@ export default function Index() {
       {/* Final CTA */}
       <section className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800"></div>
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20 animate-float"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20 animate-float" style={{ animationDelay: "1s" }}></div>
+        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20 animate-float" style={{ animationDelay: "0s" }}></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20 animate-float" style={{ animationDelay: "2s" }}></div>
 
         <div className="max-w-4xl mx-auto text-center relative z-10 text-white">
           <h2 className="text-4xl sm:text-5xl font-bold mb-6 animate-fade-in">
