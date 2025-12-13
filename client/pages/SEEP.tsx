@@ -164,7 +164,7 @@ export default function SEEP() {
       {/* Training Programs */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white via-green-50 to-white">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-20 animate-fade-in">
+          <div className="text-center mb-20">
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
               Our Four Core Programs
             </h2>
@@ -179,8 +179,7 @@ export default function SEEP() {
               <Link
                 key={program.id}
                 to={program.link}
-                className="group relative overflow-hidden rounded-3xl transform transition-all duration-500 hover:scale-105 hover-lift animate-fade-in-up"
-                style={{ animationDelay: `${index * 100}ms` }}
+                className="group relative overflow-hidden rounded-3xl transform transition-all duration-500 hover:scale-105"
               >
                 <div
                   className={`absolute inset-0 bg-gradient-to-br ${program.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
