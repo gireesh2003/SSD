@@ -155,10 +155,10 @@ export default function Index() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-blue-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-fade-in">
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
               Why Choose Swaraj?
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto animate-fade-in-delay">
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               What sets us apart in skill development and career transformation
             </p>
           </div>
@@ -190,8 +190,7 @@ export default function Index() {
               return (
                 <div
                   key={index}
-                  className="bg-white p-8 rounded-2xl border-2 border-gray-100 hover:border-blue-400 hover:shadow-xl transition-all text-center group animate-fade-in-up"
-                  style={{ animationDelay: `${index * 100}ms` }}
+                  className="bg-white p-8 rounded-2xl border-2 border-gray-100 hover:border-blue-400 hover:shadow-xl transition-all text-center group"
                 >
                   <Icon className="w-12 h-12 text-blue-600 mx-auto mb-4 group-hover:scale-125 transition-transform duration-300" />
                   <h3 className="text-lg font-bold text-gray-900 mb-2">
