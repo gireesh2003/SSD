@@ -338,11 +338,11 @@ export default function SEEP() {
             ].map((story, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-green-50 to-white rounded-2xl border-2 border-green-200 overflow-hidden hover:shadow-xl transition-all group animate-fade-in-up"
+                className="bg-gradient-to-br from-green-50 to-white rounded-2xl border-2 border-green-200 overflow-hidden hover:shadow-xl transition-all group animate-fade-in-up hover-lift"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 <div className="bg-gradient-to-r from-green-500 to-blue-600 h-32 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
-                  <div className="text-6xl">✨</div>
+                  <div className="text-6xl animate-subtle-bounce">✨</div>
                 </div>
                 <div className="p-6">
                   <h3 className="font-bold text-lg text-gray-900 mb-1">
