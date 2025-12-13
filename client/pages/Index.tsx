@@ -124,7 +124,7 @@ export default function Index() {
           >
             <div className="absolute inset-0 bg-gradient-to-br from-green-500 via-blue-600 to-blue-800 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             <div className="relative bg-white border-3 border-green-200 group-hover:border-transparent rounded-3xl p-12 sm:p-16 flex flex-col items-center text-center shadow-xl group-hover:shadow-2xl transition-all duration-500">
-              <div className="text-8xl mb-8 animate-bounce-slow">🌍</div>
+              <div className="text-8xl mb-8 animate-subtle-bounce hover-scale">🌍</div>
               <h3 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 group-hover:text-white transition-colors duration-300">
                 SEEP Program
               </h3>
