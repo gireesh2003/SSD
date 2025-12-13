@@ -208,10 +208,10 @@ export default function Index() {
       <section className="py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 animate-fade-in">
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
               Success Stories That Inspire
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto animate-fade-in-delay">
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Hear from graduates who transformed their lives
             </p>
           </div>
@@ -220,15 +220,13 @@ export default function Index() {
             {[1, 2, 3].map((story) => (
               <div
                 key={story}
-                className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200 hover:shadow-xl transition-all group animate-fade-in-up"
-                style={{ animationDelay: `${(story - 1) * 100}ms` }}
+                className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border-2 border-blue-200 hover:shadow-xl transition-all group"
               >
                 <div className="flex items-center gap-3 mb-4">
                   {[...Array(5)].map((_, i) => (
                     <Star
                       key={i}
                       className="w-5 h-5 fill-amber-400 text-amber-400 group-hover:scale-110 transition-transform duration-300"
-                      style={{ transitionDelay: `${i * 50}ms` }}
                     />
                   ))}
                 </div>
