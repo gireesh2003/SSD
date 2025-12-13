@@ -307,21 +307,21 @@ export default function Index() {
       {/* Final CTA */}
       <section className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800"></div>
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20 animate-float" style={{ animationDelay: "0s" }}></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20 animate-float" style={{ animationDelay: "2s" }}></div>
+        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20"></div>
 
         <div className="max-w-4xl mx-auto text-center relative z-10 text-white">
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6 animate-fade-in">
+          <h2 className="text-4xl sm:text-5xl font-bold mb-6">
             Ready to Change Your Life?
           </h2>
-          <p className="text-xl text-blue-100 mb-10 leading-relaxed animate-fade-in-delay">
+          <p className="text-xl text-blue-100 mb-10 leading-relaxed">
             Join thousands of graduates who have transformed their careers and
             lives through our training programs. Your success is our mission.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/contact"
-              className="px-10 py-4 bg-white text-blue-600 font-bold rounded-xl hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl transform hover:scale-105 group"
+              className="px-10 py-4 bg-white text-blue-600 font-bold rounded-xl hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl group"
             >
               <span className="flex items-center justify-center gap-2">
                 Get Started Today
@@ -330,7 +330,7 @@ export default function Index() {
             </Link>
             <Link
               to="/seep"
-              className="px-10 py-4 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition-all shadow-lg hover:shadow-xl transform hover:scale-105 group"
+              className="px-10 py-4 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition-all shadow-lg hover:shadow-xl group"
             >
               <span className="flex items-center justify-center gap-2">
                 Explore SEEP
