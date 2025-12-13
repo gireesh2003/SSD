@@ -146,8 +146,10 @@ export default function SEEP() {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-green-200 via-blue-200 to-blue-300 rounded-3xl border-4 border-dashed border-green-400 h-96 flex items-center justify-center animate-subtle-bounce hover-glow">
-              <div className="text-center">
+            <div className="bg-gradient-to-br from-green-200 via-blue-200 to-blue-300 rounded-3xl border-4 border-dashed border-green-400 h-96 flex items-center justify-center overflow-hidden group hover-glow">
+              {/* Image will be placed here */}
+              <div className="absolute inset-0 bg-cover bg-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="text-center relative z-10">
                 <div className="text-8xl mb-4 animate-scale-in" style={{ animationDelay: "0.2s" }}>🌍</div>
                 <p className="text-blue-900 font-bold text-xl animate-fade-in" style={{ animationDelay: "0.4s" }}>SEEP Program</p>
                 <p className="text-blue-800 text-sm mt-2 animate-fade-in" style={{ animationDelay: "0.6s" }}>
