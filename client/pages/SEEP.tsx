@@ -77,8 +77,8 @@ export default function SEEP() {
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-green-600 via-blue-600 to-blue-800 text-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20 animate-float"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20 animate-float" style={{ animationDelay: "1s" }}></div>
+        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20 animate-float" style={{ animationDelay: "0s" }}></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -ml-20 -mb-20 animate-float" style={{ animationDelay: "2s" }}></div>
 
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center animate-fade-in">
