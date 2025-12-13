@@ -101,7 +101,7 @@ export default function SEEP() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-50/30 to-transparent opacity-50"></div>
         <div className="max-w-7xl mx-auto relative z-10">
-          <div className="text-center mb-16 animate-fade-in">
+          <div className="text-center mb-16">
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
               What is SEEP?
             </h2>
@@ -113,7 +113,7 @@ export default function SEEP() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-            <div className="space-y-6 animate-slide-in-left">
+            <div className="space-y-6">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-3 flex items-center gap-2">
                   <span className="text-3xl">🎯</span> Our Mission
