@@ -258,10 +258,10 @@ export default function SEEP() {
             ].map((benefit, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-2xl border-2 border-green-200 hover:border-green-400 hover:shadow-xl transition-all text-center group animate-fade-in-up"
+                className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-2xl border-2 border-green-200 hover:border-green-400 hover:shadow-xl transition-all text-center group animate-fade-in-up hover-glow"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="text-5xl mb-4 group-hover:scale-125 transition-transform duration-300">
+                <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300 animate-subtle-bounce" style={{ animationDelay: `${index * 0.3}s` }}>
                   {benefit.icon}
                 </div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">
