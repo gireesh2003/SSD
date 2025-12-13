@@ -48,7 +48,7 @@ export default function Index() {
       {/* Main Value Prop */}
       <section className="relative -mt-20 px-4 sm:px-6 lg:px-8 pb-20 z-10">
         <div className="max-w-5xl mx-auto">
-          <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14 animate-fade-in-up group hover:shadow-3xl transition-all duration-500 hover-lift">
+          <div className="bg-white rounded-3xl shadow-2xl border-4 border-gradient-to-r from-blue-200 to-amber-200 p-10 sm:p-14 group hover:shadow-3xl transition-all duration-500">
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 leading-tight text-center group-hover:text-blue-700 transition-colors duration-300">
               Empowering Communities, Building Sustainable Futures
             </h1>
