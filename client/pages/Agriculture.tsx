@@ -196,9 +196,9 @@ export default function Agriculture() {
                 </li>
               </ul>
             </div>
-            <div className="bg-white p-8 rounded-2xl border-2 border-green-200 group hover:shadow-xl transition-all hover-lift animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
+            <div className="bg-white p-8 rounded-2xl border-2 border-green-200 group hover:shadow-xl transition-all">
               <h3 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2 group-hover:text-green-600 transition-colors duration-300">
-                <span className="text-2xl animate-subtle-bounce">🎯</span> Outcomes
+                <span className="text-2xl">🎯</span> Outcomes
               </h3>
               <ul className="space-y-3 text-gray-700">
                 <li className="flex items-start gap-3">
