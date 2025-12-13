@@ -33,17 +33,6 @@ const navItems: NavItem[] = [
     ],
   },
   {
-    label: "Our Training Programs",
-    children: [
-      { label: "Certified Backhoe Loader Operator", href: "/backhoe-loader" },
-      { label: "Certified Excavator Operator", href: "/excavator-operator" },
-      {
-        label: "Certified Heavy Equipment Mechanic",
-        href: "/equipment-mechanic",
-      },
-    ],
-  },
-  {
     label: "Our Partners",
     children: [
       { label: "Our Partners", href: "/partners" },
