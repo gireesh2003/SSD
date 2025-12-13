@@ -89,7 +89,7 @@ export default function Index() {
                 className="text-center p-8 bg-white rounded-2xl border-2 border-gray-100 hover:border-blue-400 hover:shadow-xl transition-all group animate-fade-in-up"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="text-5xl mb-3 group-hover:scale-110 transition-transform animate-bounce-slow" style={{ animationDelay: `${index * 0.3}s` }}>
+                <div className="text-5xl mb-3 group-hover:scale-110 transition-transform animate-subtle-bounce" style={{ animationDelay: `${index * 0.3}s` }}>
                   {stat.icon}
                 </div>
                 <p className="text-4xl font-bold text-blue-600 mb-2">
