@@ -90,8 +90,8 @@ export default function SEEP() {
             </p>
             <p className="text-lg text-green-50 max-w-3xl mx-auto leading-relaxed">
               A comprehensive initiative dedicated to transforming lives through
-              professional training, skill development, and sustainable community
-              empowerment across multiple sectors
+              professional training, skill development, and sustainable
+              community empowerment across multiple sectors
             </p>
           </div>
         </div>
@@ -106,9 +106,9 @@ export default function SEEP() {
               What is SEEP?
             </h2>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              SEEP is our unified framework that brings together four complementary
-              training and development programs to create sustainable economic
-              opportunities and community growth
+              SEEP is our unified framework that brings together four
+              complementary training and development programs to create
+              sustainable economic opportunities and community growth
             </p>
           </div>
 
@@ -119,9 +119,9 @@ export default function SEEP() {
                   <span className="text-3xl">🎯</span> Our Mission
                 </h3>
                 <p className="text-lg text-gray-700">
-                  Empower individuals and communities by providing world-class skills
-                  training, employment opportunities, and sustainable development
-                  initiatives that create lasting positive change.
+                  Empower individuals and communities by providing world-class
+                  skills training, employment opportunities, and sustainable
+                  development initiatives that create lasting positive change.
                 </p>
               </div>
               <div>
@@ -129,9 +129,10 @@ export default function SEEP() {
                   <span className="text-3xl">💡</span> Our Approach
                 </h3>
                 <p className="text-lg text-gray-700">
-                  We combine industry-recognized certifications, practical hands-on
-                  training, and job placement support to ensure our graduates become
-                  highly sought-after professionals in their respective fields.
+                  We combine industry-recognized certifications, practical
+                  hands-on training, and job placement support to ensure our
+                  graduates become highly sought-after professionals in their
+                  respective fields.
                 </p>
               </div>
               <div>
@@ -291,10 +292,7 @@ export default function SEEP() {
               { number: "95%", label: "Placement Success", icon: "🎯" },
               { number: "25+", label: "Years of Service", icon: "⭐" },
             ].map((stat, index) => (
-              <div
-                key={index}
-                className="text-center text-white group"
-              >
+              <div key={index} className="text-center text-white group">
                 <div className="text-6xl mb-3 group-hover:scale-125 transition-transform duration-300">
                   {stat.icon}
                 </div>
@@ -366,8 +364,8 @@ export default function SEEP() {
             Join SEEP Today
           </h2>
           <p className="text-xl text-gray-700 mb-10 animate-fade-in-delay">
-            Choose your path, develop your skills, and transform your future with
-            our comprehensive SEEP programs
+            Choose your path, develop your skills, and transform your future
+            with our comprehensive SEEP programs
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

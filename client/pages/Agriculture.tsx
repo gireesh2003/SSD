@@ -73,8 +73,8 @@ export default function Agriculture() {
             Agricultural Training & Development
           </h1>
           <p className="text-lg text-green-100 max-w-2xl">
-            Empowering farmers with modern techniques, sustainable practices, and
-            agricultural entrepreneurship skills
+            Empowering farmers with modern techniques, sustainable practices,
+            and agricultural entrepreneurship skills
           </p>
         </div>
       </section>
@@ -88,7 +88,9 @@ export default function Agriculture() {
               <div className="absolute inset-0 bg-cover bg-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="text-center relative z-10">
                 <div className="text-6xl mb-4">🚜</div>
-                <p className="text-green-700 font-bold">Agricultural Training</p>
+                <p className="text-green-700 font-bold">
+                  Agricultural Training
+                </p>
               </div>
             </div>
             <div>
@@ -96,14 +98,15 @@ export default function Agriculture() {
                 Transforming Agriculture Through Knowledge
               </h2>
               <p className="text-lg text-gray-700 mb-4">
-                Our agricultural training programs are designed to empower farmers and
-                rural communities with sustainable farming techniques, modern technology,
-                and business acumen to enhance productivity and livelihoods.
+                Our agricultural training programs are designed to empower
+                farmers and rural communities with sustainable farming
+                techniques, modern technology, and business acumen to enhance
+                productivity and livelihoods.
               </p>
               <p className="text-lg text-gray-700 mb-8">
-                We focus on combining traditional agricultural wisdom with contemporary
-                scientific approaches to create a sustainable future for farming
-                communities.
+                We focus on combining traditional agricultural wisdom with
+                contemporary scientific approaches to create a sustainable
+                future for farming communities.
               </p>
               <Link
                 to="/contact"
@@ -234,8 +237,8 @@ export default function Agriculture() {
             Ready to Transform Your Farming?
           </h2>
           <p className="text-xl text-green-100 mb-10 leading-relaxed">
-            Join our agricultural training program and gain the knowledge and skills
-            to improve your farm's productivity and sustainability.
+            Join our agricultural training program and gain the knowledge and
+            skills to improve your farm's productivity and sustainability.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

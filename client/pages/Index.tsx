@@ -53,7 +53,11 @@ export default function Index() {
               Empowering Communities, Building Sustainable Futures
             </h1>
             <p className="text-lg text-gray-700 text-center mb-10 max-w-3xl mx-auto group-hover:text-gray-900 transition-colors duration-300">
-              At Swaraj Society for Development, we believe every individual deserves the opportunity to thrive. Through skills training, agricultural development, community partnerships, and sustainable initiatives, we transform lives and create lasting positive change.
+              At Swaraj Society for Development, we believe every individual
+              deserves the opportunity to thrive. Through skills training,
+              agricultural development, community partnerships, and sustainable
+              initiatives, we transform lives and create lasting positive
+              change.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -113,7 +117,9 @@ export default function Index() {
               Our Comprehensive Program
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              The SEEP (Skills for Employment and Empowerment Program) unites all our core training initiatives under one transformative umbrella
+              The SEEP (Skills for Employment and Empowerment Program) unites
+              all our core training initiatives under one transformative
+              umbrella
             </p>
           </div>
 
@@ -128,7 +134,10 @@ export default function Index() {
                 SEEP Program
               </h3>
               <p className="text-xl text-gray-700 group-hover:text-white/90 transition-colors duration-300 mb-8 leading-relaxed max-w-2xl">
-                Skills for Employment and Empowerment Program - A comprehensive initiative encompassing Heavy Equipment Training, Agricultural Development, Advanced Technical Training, and Community Empowerment
+                Skills for Employment and Empowerment Program - A comprehensive
+                initiative encompassing Heavy Equipment Training, Agricultural
+                Development, Advanced Technical Training, and Community
+                Empowerment
               </p>
               <div className="flex flex-col sm:flex-row gap-4 items-center justify-center w-full mb-8">
                 <span className="inline-block px-6 py-3 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 text-sm font-bold rounded-full group-hover:bg-white/20 group-hover:text-white transition-all">
@@ -149,7 +158,6 @@ export default function Index() {
           </Link>
         </div>
       </section>
-
 
       {/* Why Choose Us */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-blue-50">
